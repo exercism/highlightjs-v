@@ -1,6 +1,6 @@
 {
   "name": "@exercism/highlightjs-v",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "V language support for Highlight.js",
   "author": "Exercism",
   "license": "MIT AND BSD-3-Clause",
